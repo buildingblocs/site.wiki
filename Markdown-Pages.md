@@ -41,8 +41,9 @@ faqs:
 ::::
 ::::EventsTimeline
 ---
-date: 12th March
-events:
+timeline:
+- date: 12th March
+- events:
   - time: 10:00 AM - 12:00 PM
     title: Introduction to Python
     author: John
@@ -52,7 +53,14 @@ events:
     title: Introduction to Python
     author: John
     desc: Python learning
-    youtube: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+    youtube: https://www.youtube.com/watch?v=6YR2nG5Zg9Y
+- date: 132th March
+- events:
+  - time: 10:00 AM - 12:00 PM
+    title: Introduction to Python
+    author: John
+    desc: Python learning
+    youtube: https://www.youtube.com/watch?v=6YR2nG5Zg9Y
 ---
 ::::
 :::
