@@ -11,7 +11,6 @@ title: 'Our Partners'
 ```
 # Creating an Event page
 Event pages are the type that is used for conferences (for now). You can apply the template by using this boilerplate code. Some example content is in the boilerplate code, just change it and you're ready to go! :)
-> Note that clickable things like the FAQ section will not work in dev for some reason. Use `npm run build` then `npm run start` to preview your code in production mode.
 ```
 ---
 title: March Conference
